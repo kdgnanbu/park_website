@@ -14,17 +14,15 @@ https://kdgnanbu.github.io/park_website/
 - CSS
 - JavaScript
 - Bootstrap
-- GitHub Pages（デプロイ）
 
 ---
 
 ## サイト内容・機能
-- 公園に関する情報の表示
-- ページ遷移
+- 公園に関する情報
 - JavaScriptによる動的な表現
   - クリックイベント
   - 表示切り替え
-  - アニメーション（あれば）
+  - アニメーション
 - レスポンシブデザイン
 
 ---
